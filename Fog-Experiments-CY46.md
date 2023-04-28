@@ -2,7 +2,7 @@
 We will continue to test the sensitivity of fog forecasts to model settings, with tests spanning a range of low visibility situations and domains, as well as land and sea cases.
 
 **Technical Info:**
-We should now use CY46 for testing - would recommend a 5 day spin-up before the start of the experiment.
+We should use CY46 for testing - would recommend a 5 day spin-up before the start of the experiment.
 
 ***Get the CY46 code***
 
