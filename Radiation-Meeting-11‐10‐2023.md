@@ -12,3 +12,5 @@ Laura highlighted the complexity of our system and the need for us to simplify w
 
 **Daniel** showed the following slides on cloud overlap:
 Slides: https://drive.google.com/file/d/10Ks3MFeUKk7GJdteybW47Khif5RusAvm/view?usp=drive_link. In a bid to address the overeastimation of SWD when NRT CAMS aerosols are used, he tested NOVLP=4 (exponential random) compared to NOVLP=6 (default, max random) - NOVLP=4 gives more clouds and less SWD as required. Laura mentioned that the cloud overlap influences diagnostics and and radiation (via the cloud-radiation interaction). Karl-Ivar will present on this too at the next microphysics meeting in November.
+
+We also discussed the writing of a CY46 paper, including future things related to radiation (NRT aerosols, ecRad etc) and how to have enough new material to ensure the paper is accepted.
