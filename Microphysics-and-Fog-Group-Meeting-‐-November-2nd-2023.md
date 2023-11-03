@@ -1,0 +1,3 @@
+**Participants**: Bjorg Jenny Engdahl, Emily Gleeson, Oskar Landgren, Rolf Heilemann Mhyre, Karl-Ivar Ivarsson, Panu Maalampi, Daniel Martín Perez, Gudrún Nína Peterson, Wim de Rooy, Laura Rontu, Metodija Shapkalijevski.
+
+Presentation by **Jenny** on slides by Trude Eidhammer on parameter estimation using ML. [Link to slides](https://docs.google.com/presentation/d/1hBi4t-L1YErp85l7Rqz-20hvvbODoCj9/edit?usp=drive_link&ouid=112123012395687539241&rtpof=true&sd=true)
